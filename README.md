@@ -22,3 +22,9 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+
+## basic_urls
+- BASE_URL=https://api.stagingeb.com
+- EASYBROKER_API_KEY=l7u502p8v46ba3ppgvj5y2aad50lb9
+
