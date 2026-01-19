@@ -42,7 +42,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "dotenv-rails", "~> 3.2"
   gem "solargraph", "~> 0.57.0"
-  gem "rufo", "~> 0.18.1"
+  gem "rufo", "~> 0.18.2"
   gem "rubocop", "~> 1.81", ">= 1.81.7"
   gem "rspec-rails", "~> 8.0", ">= 8.0.2"
   gem 'webmock', '~> 3.26', '>= 3.26.1'
